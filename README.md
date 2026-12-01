@@ -1,7 +1,11 @@
 # aoc26
 
-Run any Zig file that defines `pub fn main` directly:
+The input files are not included in the repo (As per the AoC rules).
+
+If you want to run a specific day:
+- Copy the respective aoc input into a new file at `src/day00.txt`.
+- Run the day file with:
 
 ```sh
-zig run src/main.zig
+zig run src/day00.zig
 ```
